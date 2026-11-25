@@ -257,6 +257,7 @@
 ||mplayvideos.biz^
 ||omnitrend.biz^
 ||collector-cps-live.omnitrend.biz^
+||www.on6811.biz^
 ||powerain.biz^
 ||qualuru.biz^
 ||reedthatm.biz^
@@ -1120,6 +1121,11 @@
 ||bf53ce5430c32640403c361ea4107b9d.192169536.com^
 ||ebb3aafe8e3f0224356362.192169536.com^
 ||www.192169536.com^
+||192169540.com^
+||0e121b5cf0df0dbfb4bb.192169540.com^
+||55bcddcff4aaa3ffcb67e221d7.192169540.com^
+||b39b7eddc70d4dcc16d1160fad8fd341.192169540.com^
+||www.192169540.com^
 ||193bde9ab1.com^
 ||25470c9fb7.193bde9ab1.com^
 ||199a4ae627.com^
@@ -1581,6 +1587,7 @@
 ||tg.5qwan.com^
 ||5toft8or7on8tt.com^
 ||5vbs96dea.com^
+||5xx8vn.com^
 ||6001628d3d.com^
 ||c690749e06.6001628d3d.com^
 ||6061de8597.com^
@@ -1729,6 +1736,7 @@
 ||www.77i9bet.com^
 ||77jin88.com^
 ||www.77jin88.com^
+||images.7814157.com^
 ||78359c0779.com^
 ||3c03eb25ce.78359c0779.com^
 ||789b94.com^
@@ -1838,6 +1846,7 @@
 ||efd8d8a247.86e7d35526.com^
 ||87bcb027cf.com^
 ||e2844f0af7.87bcb027cf.com^
+||images.8846148.com^
 ||8858801.com^
 ||88c75a2494.com^
 ||d5fe66f0c2.88c75a2494.com^
@@ -1990,6 +1999,7 @@
 ||t.9gag.com^
 ||web-t.9gag.com^
 ||9p6ij.com^
+||9xx8vn.com^
 ||9zmp9xxrv5.com^
 ||fibwinwptv.9zmp9xxrv5.com^
 ||a-ads.com^
@@ -2722,6 +2732,7 @@
 ||k8s-log-c1f874a604cb64b29bb69219c8faaf8b7.cn-hongkong.log.aliyuncs.com^
 ||oss-accelerate.aliyuncs.com^
 ||ksbe2u-1296-ppp.oss-accelerate.aliyuncs.com^
+||tohxa4-3780-ppp.oss-accelerate.aliyuncs.com^
 ||xux-web-config.oss-accelerate.aliyuncs.com^
 ||yfnlog-2300-ppp.oss-accelerate.aliyuncs.com^
 ||storageinstance.oss-ap-southeast-1.aliyuncs.com^
@@ -4948,6 +4959,8 @@
 ||crumpetprankerstench.com^
 ||www.crumpetprankerstench.com^
 ||cruncherpatiencestoreroom.com^
+||crxcr2.com^
+||www.crxcr2.com^
 ||cryptohotinfo.com^
 ||csqghvpsx.com^
 ||www.csqghvpsx.com^
@@ -5336,6 +5349,7 @@
 ||ads.digitalcaramel.com^
 ||digitalclickstime.com^
 ||display.digitalclickstime.com^
+||aigf.sfo2.cdn.digitaloceanspaces.com^
 ||dilutegulpedshirt.com^
 ||dimacy.com^
 ||www.dimacy.com^
@@ -6164,9 +6178,6 @@
 ||fbpigeon.com^
 ||graph.fbpigeon.com^
 ||fbs.com^
-||lookaside.fbsbx.com^
-||platform-lookaside.fbsbx.com^
-||www.fbsbx.com^
 ||fc0a58af2e.com^
 ||93fb52900c.fc0a58af2e.com^
 ||admin.blog.fc2.com^
@@ -6628,6 +6639,7 @@
 ||as.gamevui.com^
 ||gaming-adult.com^
 ||www.gaming-adult.com^
+||gamingadlt.com^
 ||gamingadult.com^
 ||tm-banners.gamingadult.com^
 ||tm-offers.gamingadult.com^
@@ -7034,6 +7046,10 @@
 ||greedcdnads.com^
 ||greenorbitly.com^
 ||greenplasticdua.com^
+||greentrafsa.com^
+||creative.greentrafsa.com^
+||go.greentrafsa.com^
+||www.greentrafsa.com^
 ||grincircus.com^
 ||gristleupanaya.com^
 ||grlurd.com^
@@ -11186,6 +11202,7 @@
 ||punoqlaslbas.com^
 ||punosy.com^
 ||source.punosy.com^
+||punyconvert.com^
 ||punyplant.com^
 ||pureapk.com^
 ||tapi.pureapk.com^
@@ -13648,6 +13665,7 @@
 ||browser.cloud.ucweb.com^
 ||cms.ucweb.com^
 ||down4.ucweb.com^
+||dw-data-channel-sg.ucweb.com^
 ||funtime.ucweb.com^
 ||gjapplog.ucweb.com^
 ||gjtrack.ucweb.com^
@@ -13823,6 +13841,8 @@
 ||unjustsubmerge.com^
 ||unlawful-inspector.com^
 ||unlawful-judgment.com^
+||unlinedsound.com^
+||www.unlinedsound.com^
 ||unlockapk.com^
 ||dl.unlockapk.com^
 ||unlocklink.com^
@@ -14845,6 +14865,7 @@
 ||xvaaa.com^
 ||xvlcbwlgpy.com^
 ||www.xvlcbwlgpy.com^
+||xx8a99.com^
 ||xxccdshj.com^
 ||xxxjmp.com^
 ||creative.xxxjmp.com^
@@ -14978,6 +14999,8 @@
 ||www.ylqbiljjlyq.com^
 ||ymmobi.com^
 ||gw-iad-bid.ymmobi.com^
+||ynpsubtm.com^
+||www.ynpsubtm.com^
 ||ynqlljbhp.com^
 ||www.ynqlljbhp.com^
 ||yochgktcxubkc.com^
@@ -14988,6 +15011,7 @@
 ||yolosong.com^
 ||yongxiandata.com^
 ||report.yongxiandata.com^
+||www.yongxiandata.com^
 ||yonhelioliskor.com^
 ||yonminuner.com^
 ||yonxatuor.com^
@@ -15334,6 +15358,20 @@
 ||pouncelimitsiwearth.cyou^
 ||ergodic.pouncelimitsiwearth.cyou^
 ||pugglewinkel.cyou^
+||qalnz7.cyou^
+||cloudj4da.qalnz7.cyou^
+||fastgobv.qalnz7.cyou^
+||file-link-jcbf7.qalnz7.cyou^
+||file-link-le2xo.qalnz7.cyou^
+||file-link-qz6ef.qalnz7.cyou^
+||gate-8xvq.qalnz7.cyou^
+||mirrororyz.qalnz7.cyou^
+||page8xvq.qalnz7.cyou^
+||retrievek77q.qalnz7.cyou^
+||secure-wu73.qalnz7.cyou^
+||static-gobv.qalnz7.cyou^
+||unlock-wu73.qalnz7.cyou^
+||www.qalnz7.cyou^
 ||reautechider.cyou^
 ||renuleelocutepsalmic.cyou^
 ||columna.renuleelocutepsalmic.cyou^
@@ -15424,6 +15462,9 @@
 ||weingut-niebergall.de^
 ||wieistmeineip.de^
 ||www.wieistmeineip.de^
+||army.delivery^
+||nsfw.army.delivery^
+||www.army.delivery^
 ||ay.delivery^
 ||backfill.ay.delivery^
 ||n3smqczqmnxwq4wpb.ay.delivery^
@@ -15654,6 +15695,8 @@
 ||pyxis.atp.fox^
 ||prod.pyxis.atp.fox^
 ||abdestudio.fr^
+||adyct.fr^
+||www.adyct.fr^
 ||ainolaconseils.fr^
 ||aisesam.fr^
 ||alsace3dconcept.fr^
@@ -15699,6 +15742,9 @@
 ||oopt.fr^
 ||media.oopt.fr^
 ||regie.oopt.fr^
+||osteopinto.fr^
+||6sldde2gb-iframe2.osteopinto.fr^
+||www.osteopinto.fr^
 ||rodamu.fr^
 ||sarahlemairepsychologue.fr^
 ||twattur.fr^
@@ -15865,6 +15911,8 @@
 ||www.agtcmuohbt.in^
 ||altjtyjw.in^
 ||www.altjtyjw.in^
+||awgsaxnzev.in^
+||www.awgsaxnzev.in^
 ||bajashpa.in^
 ||www.bajashpa.in^
 ||bicavhmr.in^
@@ -15917,6 +15965,8 @@
 ||www.ogfkpyvpe.in^
 ||ognovtfu.in^
 ||www.ognovtfu.in^
+||ohjpfawpaap.in^
+||www.ohjpfawpaap.in^
 ||onmeta.in^
 ||platform.onmeta.in^
 ||orcrcolf.in^
@@ -15948,6 +15998,8 @@
 ||sacachoxr.in^
 ||www.sacachoxr.in^
 ||sahanaconventioncentre.in^
+||saqtuwrryaft.in^
+||www.saqtuwrryaft.in^
 ||sfaobvfic.in^
 ||www.sfaobvfic.in^
 ||www.smstextmessages.in^
@@ -15955,6 +16007,8 @@
 ||www.tilstupi.in^
 ||tiwaffrm.in^
 ||www.tiwaffrm.in^
+||tufaplacjqc.in^
+||www.tufaplacjqc.in^
 ||tusbpuqtobu.in^
 ||www.tusbpuqtobu.in^
 ||unibots.in^
@@ -16132,6 +16186,14 @@
 ||qa.ad-shield.io^
 ||adapex.io^
 ||cdn.adapex.io^
+||adobe.io^
+||cc-api-data.adobe.io^
+||dc-api.adobe.io^
+||pdfnow.adobe.io^
+||rnr.adobe.io^
+||unity.adobe.io^
+||unity-an1.adobe.io^
+||www.adobe.io^
 ||api.adradv.io^
 ||adrsbl.io^
 ||tag.adrsbl.io^
@@ -16497,6 +16559,7 @@
 ||o30969.ingest.us.sentry.io^
 ||o4504890550255616.ingest.us.sentry.io^
 ||o4505071687041024.ingest.us.sentry.io^
+||o4505393339695104.ingest.us.sentry.io^
 ||o4507594317103104.ingest.us.sentry.io^
 ||o4507871583338496.ingest.us.sentry.io^
 ||o4508134825000960.ingest.us.sentry.io^
@@ -17471,6 +17534,7 @@
 ||d3g5ovfngjw9bw.cloudfront.net^
 ||d3gk2c5xim1je2.cloudfront.net^
 ||d3j1l6vosl7aib.cloudfront.net^
+||d3j8vl19c1131u.cloudfront.net^
 ||d3jzhqnvnvdy34.cloudfront.net^
 ||d3l739e8r8y9v7.cloudfront.net^
 ||d3lcz8vpax4lo2.cloudfront.net^
@@ -18110,6 +18174,10 @@
 ||oupusoma.net^
 ||ourbrowser.net^
 ||oxbet.net^
+||p7cloud.net^
+||location.p7cloud.net^
+||silo56.p7cloud.net^
+||ua.p7cloud.net^
 ||pagefair.net^
 ||asset.pagefair.net^
 ||pages06.net^
@@ -20822,6 +20890,7 @@
 ||nhat.vip^
 ||nhatvip.vip^
 ||okwintv-tructiepbongda.vip^
+||myerj.on686f.vip^
 ||oxlive.vip^
 ||idol.oxlive.vip^
 ||livestream.oxlive.vip^
@@ -21495,6 +21564,7 @@
 ||ethecountryw.xyz^
 ||ewsobrwghhoc.xyz^
 ||exclusivesearches.xyz^
+||exyyswly.xyz^
 ||ezaicmee.xyz^
 ||f1272serve.xyz^
 ||fangwine.xyz^
@@ -22292,6 +22362,8 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||accounts.google.com/_/IdpIFrameHttp/cspreport/fine-allowlist
 ||accounts.google.com/gsi/log
 ||accounts.google.com/v3/signin/_/AccountsSignInUi/browserinfo
+||adobe.com/experienceedge/
+||adobe.com/seotech/
 ||aistudio.google.com/_/MakerSuite/jserror
 ||amazonaws.com/*/*prebid.js
 ||amazonaws.com/*jsstore/
@@ -22377,6 +22449,7 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||chatgpt.com/backend-api/sentinel/
 ||chatgpt.com/ces/
 ||chatgpt.com/unauth-mweb/connectivity-probe
+||chaturbate.com/api/public/affiliates/
 ||chaturbate.com/in/
 ||chaturbate.com/tours/
 ||chaturbate.com^$third-party,subdocument
@@ -22391,6 +22464,7 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||cnet.com/ext/
 ||cnet.com/irb/lib/dist/prod/bidbarrel-cnet*.js
 ||codepen.io/cpe/csp
+||commerce.adobe.com/amsterdam/log
 ||community.cloudflare.com/deprecation-collector/
 ||community.cloudflare.com/discourse-interstitial/
 ||console.cloud.google.com/p/heartbeat
@@ -22679,6 +22753,7 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||twitter.com/i/api/1.1/jot/
 ||unpkg.com/web-vitals
 ||useblackbox.io/tlm
+||viblo.asia/p/null
 ||viblo.asia/v3/stats/track/
 ||vimeo.com/ablincoln/
 ||virustotal.com/gui/_log-error
@@ -22843,7 +22918,7 @@ hitomi.la#%#(()=>{window.addEventListener('DOMContentLoaded',()=>{var e=document
 hitomi.la,myreadingmanga.info#%#(()=>{Object.defineProperty(window,'adConfig',{value:void 0,writable:false})})();
 idoitmyself.xyz#%#(()=>{console.clear=void 0;document.write=void 0;window.open=void 0;Object.defineProperties(window,{devtoolsDetector:{value:void 0,writable:false},ADS_CONFIG:{value:void 0,writable:false},get_ads_func:{value:void 0,writable:false},run:{value:void 0,writable:false},loadAds:{value:void 0,writable:false},ct_func:{value:void 0,writable:false}});Object.defineProperties(Object,{isEnable:{value:void 0,writable:false},isOpen:{value:void 0,writable:false}});window.addEventListener('DOMContentLoaded',()=>{var e=document.querySelectorAll('.fx-right.fx-sda.affix');if(e.length!==0){e.forEach(el=>{el.remove()})}if(typeof $==='function'&&typeof $.isFunction==='function'){$(window).off('load');$('body').off('keydown');setTimeout(()=>{$('body').off('click')},1010)}})})();
 imgur.com#%#(()=>{window.usesABP=false})();
-katfile.biz,katfile.co,katfile.com,katfile.online,katfile.space,katfile.vip#%#(()=>{Object.defineProperties(window,{popns:{value:void 0,writable:false},kfSlowPopAd:{value:void 0,writable:false},KF_SLOW_ADS_ON:{value:false,writable:false}});var t=setInterval(()=>{if(typeof $==='function'&&typeof $.isFunction==='function'){$('#fbtn1,#m_fbtn1,.downloadbtn,#dlink').off('click');$('#fbtn1,#m_fbtn1').click(n=>{n.preventDefault();$('#freebtn').click()});$('button.downloadbtn:not(#downloadbtn)').click(function(n){n.preventDefault();$('#btn_download').submit()})}},100)})();
+katfile.biz,katfile.co,katfile.com,katfile.online,katfile.space,katfile.vip#%#(()=>{Object.defineProperties(window,{popns:{value:void 0,writable:false},kfSlowPopAd:{value:void 0,writable:false},KF_SLOW_ADS_ON:{value:false,writable:false}});window.addEventListener('DOMContentLoaded',()=>{var elm=document.getElementById('kfGridBot');if(elm!==null)elm.remove()});var timer=setInterval(()=>{if(typeof $==='function'&&typeof $.isFunction==='function'){$('#fbtn1,#m_fbtn1,.downloadbtn,#dlink').off('click');$('#fbtn1,#m_fbtn1').click(()=>$('#freebtn').click());$('button#fbtn1').click(()=>$('#btn_download').submit());clearInterval(timer)}},100)})();
 kenhdammy.com#%#(()=>{Object.defineProperties(window,{'defeatIE':{value:void 0,writable:false},'defeatNS':{value:void 0,writable:false},'shortcut':{value:void 0,writable:false},'vtlai_popup':{value:void 0,writable:false}});Object.defineProperty(document,'oncontextmenu',{value:void 0,writable:false})})();
 kimcartoon.si#%#(()=>{window.check_adblock=true;window.addEventListener('DOMContentLoaded',()=>{var el=document.querySelector('#container > #adsIfrme');if(el!==null){el.removeAttribute('id')}})})();
 mail.google.com,login.yahoo.com#%#(()=>{var s=/(?:\S+)?ads(?:\S+)?/gi;document.querySelectorAll('[class*="ads" i]').forEach(e=>{var matches=e.className.match(s);if(matches!==null){e.classList.remove(...matches)}});new MutationObserver(mutations=>{mutations.forEach(mutation=>{mutation.addedNodes.forEach(node=>{if(node.nodeType===1){if(typeof node.matches==='function'&&node.matches('[class*="ads" i]')===true){var matches=node.className.match(s);if(matches!==null){node.classList.remove(...matches)}}node.querySelectorAll('[class*="ads" i]').forEach(e=>{var matches=e.className.match(s);if(matches!==null){e.classList.remove(...matches)}})}})})}).observe(document.documentElement,{childList:true,subtree:true})})();
@@ -22904,7 +22979,7 @@ apkpure.com###policy-info,.chrome-install-pop,.download-vip-subscribe-wrap,.js-a
 baeldung.com##div.code-block:has(div.topAdContainer)
 baidu.com###branding_ads,#web-right-view,.ad-multi-tips,.ad-platform-tips,.cps_wrap,.j_click_stats,.video-ad-creative-card
 bilibili.com###activity_vote,#bannerAd,#live_recommand_report,#slide_ad,.ad-floor-exp,.ad-report,.pop-live-small-mode,.right-bottom-banner,.video-page-game-card-small,.video-page-special-card-small,[href*="cm.bilibili.com"],div.activity-m-v1
-bing.com###adstop_gradiant_separator,.b_spa_adblock,.ins_exp.vsp,.irptaads,.rewards_promo_acf,.vsp_ads_c,div#b_pole,div.b_ad,div.b_adcard,div.b_slidebar > div.slide:has(div.b_ad),div.b_slidebar > div.slide:has(div.b_adcard),div[elementtiming="frp.AdsTop"],li.b_ad,li.b_adTop,ol#b_context > li.b_ans.sb_genserp_va[data-partnertag],ol#b_context > li.b_ans[data-partnertag]:has(div.va_gc_ads),ol#b_results > li.b_algo > div.b_vlist2col:has(div[class^="ad_"]),ol#b_results > li.b_algo:has(> div.adsMvCarousel),ol#b_topw.b_results_eml > li[style="display: inline-block;"]
+bing.com###adstop_gradiant_separator,.b_spa_adblock,.ins_exp.vsp,.irptaads,.rewards_promo_acf,.vsp_ads_c,div#b_pole,div.b_ad,div.b_adcard,div.b_slidebar > div.slide:has(div.b_ad),div.b_slidebar > div.slide:has(div.b_adcard),div[elementtiming="frp.AdsTop"],li.b_ad,li.b_adTop,ol#b_context > li.b_ans.sb_genserp_va[data-partnertag],ol#b_context > li.b_ans[data-partnertag]:has(div.va_gc_ads),ol#b_context > ul[data-partnertag]:has(div[class^="mma_smallcard"]),ol#b_results > li.b_algo > div.b_vlist2col:has(div[class^="ad_"]),ol#b_results > li.b_algo:has(> div.adsMvCarousel),ol#b_topw.b_results_eml > li[style="display: inline-block;"]
 boyfriend.tv,boyfriendtv.com###js-ads-modal,#rightside2,.ads-wrapper,.eu-cookies,.js-right-no-ads,.vast-overlay,.video-extra-wrapper,.x-news-line,[class$="advi" i],[href*="gobanner"],[src*="paysite"],a.new-videoplayer-overlay,button#js-chat-bubble.chat-bubble,div.adblock:has(div.media-item.no-popup),div.container:has(h3 > a[href="/gay-live-sex-cams/"]),div.container:has(h3 > a[href="/live-cam-models/"]),div.content-block.js-quiet:has(iframe),div.js-toggle-content-wrapper:has(div.adblock > div.main-see-more-wrapper),div.js-toggle-content-wrapper:has(div.media-item.no-popup),div.js-toggle-content-wrapper:has(li.mtile-x7.js-quiet),div.js-toggle-content-wrapper[style=""]:has(a[href="/gay-live-sex-cams/"]),div.js-toggle-content-wrapper[style=""]:has(a[href="/live-cam-models/"]),div.media-item.no-popup,div.no-popup:has(div[data-id^="sc-"]),div.video-listing > div.box-listing:has(div.js-quiet),div.video-listing > div.js-quiet:has(div[data-id^="sc-"]),div.wgt-container,div:not([class]):not([id]):has(> div[style] > span[title="FapHouse" i]),div:not([class]):not([id]):has(a[class^="fh-"]),li.media-item.no-popup,li.mtile-x7.js-quiet
 camelliatransgroup.com,dhcc.xyz##[id^="sticky-footer" i]
 check-host.net##div#content2 div[class$="tive"],div#content2 div[class^="mt-"]:not([id="terminal-frame"]),div#prepender[data-prefix],div.container > div.flex.w-full[id$="main"],div.ri-btive:has(a.aforce),div.ri-btive[id$="-line"],div[id$="-splash"],div[id^="yourip"] > div[class^="host"],div[id^="yourip"] > div[id^="host"],footer > div.countryAll,footer > div.countryIR
