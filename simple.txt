@@ -4051,6 +4051,8 @@
 ||platform-k8s.bricks-co.com^
 ||matomo.platform-k8s.bricks-co.com^
 ||bricksfounders.com^
+||brief-kitchen.com^
+||www.brief-kitchen.com^
 ||brieflizard.com^
 ||brightadnetwork.com^
 ||metrics.brightcove.com^
@@ -6285,6 +6287,9 @@
 ||filenimbus.com^
 ||filesusr.com^
 ||irdbg.filesusr.com^
+||fillout.com^
+||server.fillout.com^
+||www.fillout.com^
 ||filmishquila.com^
 ||gn.filmishquila.com^
 ||finalizeforce.com^
@@ -6364,6 +6369,8 @@
 ||fluttermotorway.com^
 ||fly88h.com^
 ||ttclub.fly88h.com^
+||fly88tet2027.com^
+||www.fly88tet2027.com^
 ||flyblowfilippi.com^
 ||yc.flyblowfilippi.com^
 ||fmealwtuctul.com^
@@ -9064,6 +9071,10 @@
 ||click-v4.mainexpclkdir.com^
 ||mainscriptduck.com^
 ||cs10.mainscriptduck.com^
+||majesticsofaindia.com^
+||cdn.majesticsofaindia.com^
+||s.majesticsofaindia.com^
+||www.majesticsofaindia.com^
 ||majomalonic.com^
 ||api.majorgeeks.com^
 ||ra.majorgeeks.com^
@@ -15499,6 +15510,9 @@
 ||weingut-niebergall.de^
 ||wieistmeineip.de^
 ||www.wieistmeineip.de^
+||fly88.deals^
+||a88ylf.fly88.deals^
+||www.fly88.deals^
 ||army.delivery^
 ||nsfw.army.delivery^
 ||www.army.delivery^
@@ -15956,8 +15970,12 @@
 ||www.bicavhmr.in^
 ||bkontegudnm.in^
 ||www.bkontegudnm.in^
+||bzyjisbtalp.in^
+||www.bzyjisbtalp.in^
 ||can-get-some.in^
 ||eu.can-get-some.in^
+||caqduggreq.in^
+||www.caqduggreq.in^
 ||ciqfawsa.in^
 ||www.ciqfawsa.in^
 ||cunppiapja.in^
@@ -16004,6 +16022,9 @@
 ||www.ognovtfu.in^
 ||ohjpfawpaap.in^
 ||www.ohjpfawpaap.in^
+||oksp.in^
+||cdn.oksp.in^
+||www.oksp.in^
 ||onmeta.in^
 ||platform.onmeta.in^
 ||orcrcolf.in^
@@ -17052,6 +17073,8 @@
 ||www.piclick.me^
 ||playhbet.me^
 ||q2h0x5l7gj8xdm5wdx8ht5szd4jw8nzq5klt8sr9sk2zjg6mtk0q8xzi0i9z.me^
+||rsms.me^
+||www.rsms.me^
 ||sin88.me^
 ||t2zc6vo8zj2ch6sh6kvu5vq8cjz4iv8v2aj1ckjy8zktaj8vm6visk6als8l.me^
 ||tnedi.me^
@@ -18831,6 +18854,7 @@
 ||anothingfruit.org^
 ||aomedia.org^
 ||aqml.org^
+||araplhn.org^
 ||assetsconfigcdn.org^
 ||attcloud.org^
 ||api-boutique-new88.attcloud.org^
@@ -19245,6 +19269,7 @@
 ||www.oldassist.pro^
 ||olineman.pro^
 ||onewastansepa.pro^
+||openorder.pro^
 ||outgoingfan.pro^
 ||patithatspartal.pro^
 ||pbnv9n2q.pro^
@@ -19922,6 +19947,9 @@
 ||t.nettrck.store^
 ||news360.store^
 ||tracking.news360.store^
+||nnmn.store^
+||reqtracker.nnmn.store^
+||www.nnmn.store^
 ||piaroankenyte.store^
 ||systemcdncdn.store^
 ||abc.systemcdncdn.store^
@@ -19954,6 +19982,8 @@
 ||futurehybrid.tech^
 ||sommelier.futurehybrid.tech^
 ||jankersfittage.tech^
+||okspin.tech^
+||www.okspin.tech^
 ||paht.tech^
 ||primis.tech^
 ||live.primis.tech^
@@ -22146,7 +22176,8 @@ $removeparam=/(?:aff_id|campaign_?id|fbclid|gad_[a-z]+|gbra_?id|gclid|pxl|spot_i
 /(?:adurl|spot_?id)=/$match-case
 /(?:blank|empty|ren|solid|stats|trans)\.gif/$image
 /(?:code|D1ySi8Uk|sfp|snowplow\.sp)\.js/$match-case,script
-/(?:csi|error|gen(?:erate)?)_?204/
+! /(?:client|csi|error|gen(?:erate)?|player)_?204/
+/(?:client|csi|error|player)_?204/
 /(?:fac|fp\.rev11|ntfc|(?<!log)out|promo|vast)\.php/
 /(?:sa-sdk-javascript|web-vitals)@/$script
 /(?<!(?:magnific|self-answer|tag-suggest)[-,])popup/$domain=~drive.google.com|~stackoverflow.com|~wikipedia.org,match-case
@@ -22404,12 +22435,8 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||abs.twimg.com/x-web/x-web/assets/install-sentry-tracing-*.js
 ||abs.twimg.com/x-web/x-web/assets/tap-hand-*.js
 ||account.live.com/API/ReportClientEvent
-||accounts.google.com/_/IdpIFrameHttp/cspreport/fine-allowlist
-||accounts.google.com/gsi/log
-||accounts.google.com/v3/signin/_/AccountsSignInUi/browserinfo
 ||adobe.com/experienceedge/
 ||adobe.com/seotech/
-||aistudio.google.com/_/MakerSuite/jserror
 ||amazonaws.com/*/*prebid.js
 ||amazonaws.com/*jsstore/
 ||amazonaws.com/telemetry.bydata/freeconvert/bydataAnalytics.js
@@ -22428,6 +22455,7 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||apkmody.com/*/admanager.js
 ||aplus.qwen.ai/aes.1.1
 ||aplus.qwen.ai/v.gif
+||apple.com/api/csp-report
 ||apps.microsoft.com/assets/js/telemetry-*.js
 ||apps.microsoft.com/clarity.js
 ||apps.microsoft.com/offline.html
@@ -22581,6 +22609,13 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||githack.com/ad-shield/
 ||github.com/dashboard/cap_banner
 ||github.com/in-product-messaging/copilot-budget-request-banner
+||google.*/*/AccountsSignInUi/browserinfo
+||google.*/*/BardChatUi/cspreport
+||google.*/*/BardChatUi/jserror
+||google.*/*/IdpIFrameHttp/cspreport
+||google.*/*/InstantbuyFrontendBuyflowPayframeUi/jserror
+||google.*/*/MakerSuite/jserror
+||google.*/*/SubscriptionsManagementUi/jserror
 ||google.*/_/FootprintsMyactivityUi/
 ||google.*/ads/
 ||google.*/adsense/domains/caf.js
@@ -22588,7 +22623,8 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||google.*/ccm/collect
 ||google.*/client_204
 ||google.*/g/collect
-||google.*/gen_204
+! ||google.*/gen_204
+||google.*/gsi/log
 ||google.*/httpservice/retry/jserror
 ||google.*/httpservice/retry/ValidationAsyncService/Validate
 ||google.*/js/google.js
@@ -22596,10 +22632,9 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||google.*/measurement/
 ||google.*/pagead/
 ||google.*/rmkt/collect
-||google.com/_/BardChatUi/cspreport
-||google.com/_/BardChatUi/jserror
 ||googleapis.com/androidantiabuse/
 ||googleapis.com/androidcheck/
+! ||googlevideo.com/generate_204
 ||grammarly.com/api/tracking/
 ||grammarly.com/inkwell/
 ||graph.facebook.com/*/activities?access_token=&event=
@@ -22653,7 +22688,6 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||kissanime.com.ru/rmad.php
 ||lastpass.com/lpapi/analytics/
 ||linkedin.com/li/track
-||linkedin.com/li/track
 ||linkedin.com/pulse/api/ingraphs/
 ||linkedin.com/security/csp
 ||login.genspark.ai/gensparkad.onmicrosoft.com/B2C_1_new_login/client/perftrace
@@ -22706,7 +22740,6 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||pan.baidu.com/bpapi/analytics
 ||passport.baidu.com/viewlog
 ||patreon.com/api/tracking
-||pay.google.com/gp/p/_/InstantbuyFrontendBuyflowPayframeUi/jserror
 ||perplexity.ai/js/count/*/loader*.js
 ||perplexity.ai/pixel/
 ||perplexity.ai/rest/event/analytics
@@ -22838,40 +22871,28 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||you.com/scripts/appsFlyer.js
 ||you.com/scripts/gtm.js
 ||you.com/scripts/microsoft.js
-||youtube-nocookie.com/api/stats/ads
-||youtube-nocookie.com/api/stats/atr
-||youtube-nocookie.com/api/stats/playback
-||youtube-nocookie.com/api/stats/qoe*el=adunit
-||youtube-nocookie.com/api/stats/watchtime*el=adunit
-||youtube-nocookie.com/csi_204
-||youtube-nocookie.com/cspreport/common
-||youtube-nocookie.com/gen_204
-||youtube-nocookie.com/generate_204
-||youtube-nocookie.com/pagead/
-||youtube-nocookie.com/pcs/
-||youtube-nocookie.com/player_204
-||youtube-nocookie.com/ptracking?
-||youtube-nocookie.com/s/player/*/ad.js
-||youtube-nocookie.com/youtubei/v1/guide
-||youtube-nocookie.com/youtubei/v1/log_event
-||youtube-nocookie.com/youtubei/v1/player/ad_break
-||youtube.com/api/stats/ads
-||youtube.com/api/stats/atr
-||youtube.com/api/stats/playback
-||youtube.com/api/stats/qoe*el=adunit
-||youtube.com/api/stats/watchtime*el=adunit
-||youtube.com/csi_204
-||youtube.com/cspreport/common
-||youtube.com/gen_204
-||youtube.com/generate_204
-||youtube.com/pagead/
-||youtube.com/pcs/
-||youtube.com/player_204
-||youtube.com/ptracking?
-||youtube.com/s/player/*/ad.js
-||youtube.com/youtubei/v1/guide
-||youtube.com/youtubei/v1/log_event
-||youtube.com/youtubei/v1/player/ad_break
+||youtube*.com/api/stats/ads
+||youtube*.com/api/stats/atr
+||youtube*.com/api/stats/playback
+||youtube*.com/api/stats/qoe*el=adunit
+||youtube*.com/api/stats/watchtime*el=adunit
+||youtube*.com/csi_204
+||youtube*.com/cspreport/common
+||youtube*.com/embed/establish_zw
+||youtube*.com/establish_zw
+! ||youtube*.com/gen_204
+! ||youtube*.com/generate_204
+||youtube*.com/measurement/
+||youtube*.com/pagead/
+||youtube*.com/pcs/
+||youtube*.com/player_204
+||youtube*.com/ptracking?
+||youtube*.com/s/player/*/ad.js
+||youtube*.com/youtubei/v1/att/log
+||youtube*.com/youtubei/v1/guide
+||youtube*.com/youtubei/v1/log_event
+||youtube*.com/youtubei/v1/player/ad_break
+! ||ytimg.com/generate_204
 ||z.ai/api/v1/event/report
 ||z.com/CommonBG/SaveCSPReport
 ||z.com/echo/
