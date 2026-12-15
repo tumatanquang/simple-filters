@@ -1141,6 +1141,7 @@
 0.0.0.0 www.192169536.com
 0.0.0.0 192169540.com
 0.0.0.0 0e121b5cf0df0dbfb4bb.192169540.com
+0.0.0.0 3f7c22bd770571a4188d33.192169540.com
 0.0.0.0 55bcddcff4aaa3ffcb67e221d7.192169540.com
 0.0.0.0 b39b7eddc70d4dcc16d1160fad8fd341.192169540.com
 0.0.0.0 fb4ce08d1d4836ec8a9ff43bfd3b.192169540.com
@@ -6918,7 +6919,6 @@
 0.0.0.0 cello.client-channel.google.com
 0.0.0.0 alkalimakersuite-pa.clients.google.com
 0.0.0.0 ogads-pa.clients.google.com
-0.0.0.0 waa-pa.clients.google.com
 0.0.0.0 addons-pa.clients6.google.com
 0.0.0.0 alkalimakersuite-pa.clients6.google.com
 0.0.0.0 appsgrowthpromo-pa.clients6.google.com
@@ -6928,8 +6928,6 @@
 0.0.0.0 peoplestackwebexperiments-pa.clients6.google.com
 0.0.0.0 realtimesupport.clients6.google.com
 0.0.0.0 scone-pa.clients6.google.com
-0.0.0.0 signaler-pa.clients6.google.com
-0.0.0.0 waa-pa.clients6.google.com
 0.0.0.0 corp.google.com
 0.0.0.0 uberproxy-pen-redirect.corp.google.com
 0.0.0.0 cse.google.com
@@ -6980,7 +6978,6 @@
 0.0.0.0 footprints-pa.clients6.googleapis.com
 0.0.0.0 geller-pa.clients6.googleapis.com
 0.0.0.0 imasdk.clients6.googleapis.com
-0.0.0.0 jnn-pa.clients6.googleapis.com
 0.0.0.0 logging.clients6.googleapis.com
 0.0.0.0 monitoring.clients6.googleapis.com
 0.0.0.0 nearbysharing-pa.clients6.googleapis.com
@@ -7013,7 +7010,6 @@
 0.0.0.0 footprints-pa.googleapis.com
 0.0.0.0 geller-pa.googleapis.com
 0.0.0.0 imasdk.googleapis.com
-0.0.0.0 jnn-pa.googleapis.com
 0.0.0.0 logging.googleapis.com
 0.0.0.0 monitoring.googleapis.com
 0.0.0.0 nearbysharing-pa.googleapis.com
@@ -10569,6 +10565,8 @@
 0.0.0.0 ourcommonstories.com
 0.0.0.0 ourlittlenews.com
 0.0.0.0 www.ourlittlenews.com
+0.0.0.0 ourlivechat.com
+0.0.0.0 www.ourlivechat.com
 0.0.0.0 oustoope.com
 0.0.0.0 outbidplacardshowman.com
 0.0.0.0 outbrain.com
@@ -22049,6 +22047,12 @@
 0.0.0.0 vadbpmwycdc.xyz
 0.0.0.0 vapleremtbax.xyz
 0.0.0.0 vbiovikoyacycj.xyz
+0.0.0.0 vejszri.xyz
+0.0.0.0 file-link-oasmc.vejszri.xyz
+0.0.0.0 host-ckvd.vejszri.xyz
+0.0.0.0 links-d2kj.vejszri.xyz
+0.0.0.0 panel-d2kj.vejszri.xyz
+0.0.0.0 www.vejszri.xyz
 0.0.0.0 vekvkutclkuh.xyz
 0.0.0.0 veukrnmen.xyz
 0.0.0.0 vhpyuhwr.xyz
@@ -22145,6 +22149,7 @@
 0.0.0.0 vast.yomeno.xyz
 0.0.0.0 youcams.xyz
 0.0.0.0 en.youcams.xyz
+0.0.0.0 www.youcams.xyz
 0.0.0.0 yprmiumi.xyz
 0.0.0.0 ypy02.xyz
 0.0.0.0 ypy12.xyz
