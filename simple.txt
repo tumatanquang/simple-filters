@@ -454,6 +454,8 @@
 ||6meeripw061124z.cfd^
 ||90003cfd.cfd^
 ||abovebaklawa.cfd^
+||adspro.cfd^
+||www.adspro.cfd^
 ||apocopepotgun.cfd^
 ||arguesdevex.cfd^
 ||asdfdr.cfd^
@@ -601,6 +603,12 @@
 ||twitb.click^
 ||cdnw.twitb.click^
 ||www.twitb.click^
+||tyi6ur.click^
+||archivekmrf.tyi6ur.click^
+||loadvwx8.tyi6ur.click^
+||new-file-vzjrb.tyi6ur.click^
+||validatevwx8.tyi6ur.click^
+||www.tyi6ur.click^
 ||uofrm7yv.click^
 ||videofull.click^
 ||vidfme.click^
@@ -1143,9 +1151,13 @@
 ||www.192169536.com^
 ||192169540.com^
 ||0e121b5cf0df0dbfb4bb.192169540.com^
+||3416392d4809497b4bc6bb55686ac1d8.192169540.com^
+||352be4d5cb55662c.192169540.com^
 ||3f7c22bd770571a4188d33.192169540.com^
 ||55bcddcff4aaa3ffcb67e221d7.192169540.com^
 ||b39b7eddc70d4dcc16d1160fad8fd341.192169540.com^
+||dc7d45e7af6758f731.192169540.com^
+||e67de5e66a8cee9894e913.192169540.com^
 ||fb4ce08d1d4836ec8a9ff43bfd3b.192169540.com^
 ||www.192169540.com^
 ||193bde9ab1.com^
@@ -1713,6 +1725,8 @@
 ||33a81b5b91.6ec7e42994.com^
 ||6ef2279e3d.com^
 ||23232c06bc.6ef2279e3d.com^
+||6f88b0fec7.com^
+||9838ea58d1.6f88b0fec7.com^
 ||6gapi.com^
 ||6sense.com^
 ||epsilon.6sense.com^
@@ -3459,6 +3473,8 @@
 ||05845192a8.b42fb8d81e.com^
 ||b4ba3365d5.com^
 ||700f9a0406.b4ba3365d5.com^
+||b4c23a6547.com^
+||18caf0547b.b4c23a6547.com^
 ||b5c28f9b84.com^
 ||36b963fd4a.b5c28f9b84.com^
 ||b5e75c56.com^
@@ -15511,6 +15527,8 @@
 ||bintu-h5live-secure.nanocosmos.de^
 ||demo.nanocosmos.de^
 ||oehmgen-bierbaum-maler.de^
+||opzovzdria.de^
+||www.opzovzdria.de^
 ||pagazqoxgn.de^
 ||www.pagazqoxgn.de^
 ||pelikan-hauskrankenpflege.de^
@@ -15537,6 +15555,8 @@
 ||weingut-niebergall.de^
 ||wieistmeineip.de^
 ||www.wieistmeineip.de^
+||wtuarrlwe.de^
+||www.wtuarrlwe.de^
 ||fly88.deals^
 ||a88ylf.fly88.deals^
 ||www.fly88.deals^
@@ -15989,6 +16009,8 @@
 ||www.agtcmuohbt.in^
 ||altjtyjw.in^
 ||www.altjtyjw.in^
+||avhnufwzao.in^
+||www.avhnufwzao.in^
 ||awgsaxnzev.in^
 ||www.awgsaxnzev.in^
 ||bajashpa.in^
@@ -15997,6 +16019,8 @@
 ||www.bicavhmr.in^
 ||bkontegudnm.in^
 ||www.bkontegudnm.in^
+||buhkhoatnap.in^
+||www.buhkhoatnap.in^
 ||bzyjisbtalp.in^
 ||www.bzyjisbtalp.in^
 ||can-get-some.in^
@@ -19834,6 +19858,20 @@
 ||tb.baimgfroggd.site^
 ||bc.site^
 ||ld.bc.site^
+||bwrdln4.site^
+||analyzedj2r.bwrdln4.site^
+||appsnmfm.bwrdln4.site^
+||claimdj2r.bwrdln4.site^
+||file-link-fij3u.bwrdln4.site^
+||file-link-h9rvr.bwrdln4.site^
+||file-link-vr2bw.bwrdln4.site^
+||hosts8uy.bwrdln4.site^
+||loadp04l.bwrdln4.site^
+||prepare-eyz6.bwrdln4.site^
+||resolve-p04l.bwrdln4.site^
+||storekox6.bwrdln4.site^
+||url-eyz6.bwrdln4.site^
+||www.bwrdln4.site^
 ||chairwaydenew.site^
 ||chomsao.site^
 ||cryptobrowser.site^
@@ -19989,6 +20027,8 @@
 ||trongtu.store^
 ||viadata.store^
 ||worshippers.store^
+||zyrogi.store^
+||www.zyrogi.store^
 ||lessbutbetter.studio^
 ||u.lessbutbetter.studio^
 ||bbwsex.su^
@@ -22491,6 +22531,7 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 @@||s.yimg.*/nq/nv/js/novation_app*.js
 @@||uploads.disquscdn.com^
 @@||uploads.services.disqus.com^
+@@||youtube.com/youtubei/v1/att/log
 ||101domain.com/js/widgets/cookie-policy-check*.js
 ||10minutemail.com/ub/
 ||a-cdn.anthropic.com/v1/projects/*/settings
@@ -22523,7 +22564,7 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||apps.microsoft.com/offline.html
 ||arena.ai/ingest/
 ||arms-retcode.aliyuncs.com/r.png
-||assets.alicdn.com/g/??/sd/baxia/
+||assets.alicdn.com/g/qwenweb/qwen-chat-fe/*/js/adjust-latest-*.js
 ||assets.genius.com/javascripts/compiled/DfpAd-*.js
 ||assets.genius.com/javascripts/compiled/reactAds-*.js
 ||assets.genius.com/javascripts/compiled/SidebarAd-*.js
@@ -22581,7 +22622,6 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||chat.qwen.ai/scripts/stat.js
 ||chatgpt.com/awe/api/v2/rum
 ||chatgpt.com/backend-api/beacons/
-||chatgpt.com/backend-api/sentinel/
 ||chatgpt.com/ces/
 ||chatgpt.com/unauth-mweb/connectivity-probe
 ||chaturbate.com/api/public/affiliates/
@@ -22659,7 +22699,6 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||fullboys.com/Content/player/mini/cliplayer-mini.js
 ||g.alicdn.com/aes/??tracker/
 ||g.alicdn.com/aes/tracker-plugin-survey-ui/
-||g.alicdn.com/sd/baxia*/
 ||g.alicdn.com/secdev/sufei_data/
 ||gateway.grammarly.com/experimentation/treatment/
 ||gaymaletube.com/js/analytics
@@ -22956,12 +22995,12 @@ quora.com##.spacing_log_question_page_ad,div.Bundle:not([class*=" "])[data-clog-
 ||youtube*.com/player_204
 ||youtube*.com/ptracking?
 ||youtube*.com/s/player/*/ad.js
-||youtube*.com/youtubei/v1/att/log
 ||youtube*.com/youtubei/v1/guide
 ||youtube*.com/youtubei/v1/log_event
 ||youtube*.com/youtubei/v1/player/ad_break
 ||youtube*.com/youtubei/v1/player/heartbeat
 ||youtube*.com/youtubei/v1/updated_metadata
+||youtube*.com/ytcs/adview
 ||z.ai/api/v1/event/report
 ||z.com/CommonBG/SaveCSPReport
 ||z.com/echo/
@@ -23042,7 +23081,7 @@ check-host.net#%#(()=>{Object.defineProperty(window,'ad_prepend',{value:void 0,w
 d0000d.com,do0od.com,dood.la,dood.pm,dood.re,dood.so,dood.to,dood.wf,dood.yt,doods.pro,dooood.com,ds2play.com,dsvplay.com#%#(()=>{Object.defineProperties(window,{'check':{value:()=>{},writable:false},'minimalUserResponseInMiliseconds':{value:void 0,writable:false},'tryCount':{value:void 0,writable:false}});window.addEventListener('DOMContentLoaded',()=>{if(typeof dsplayer==='object'&&dsplayer!==null){dsplayer.on('keydown',e=>{if(e.ctrlKey===true&&e.key==='s'&&dsplayer.cache_.src!==null){e.preventDefault();if(confirm('Download video?')===true){window.open(dsplayer.cache_.src)}}});dsplayer.volume(0);dsplayer.muted(true);localStorage.setItem('volume',0)}Object.defineProperties(window,{'disabledEvent':{value:()=>{},writable:false},'DoodPop':{value:void 0,writable:false},'googleAd':{value:null,writable:true},'hab':{value:()=>{return false},writable:false},'minimalUserResponseInMiliseconds':{value:void 0,writable:false},'PushOpen':{value:()=>{},writable:false},'sendGA':{value:()=>{},writable:false},'tryCount':{value:void 0,writable:false}})})})();
 dailyuploads.net#%#(()=>{Object.defineProperties(window,{'adEnable':{value:true,writable:false},'artvideovr':{value:void 0,writable:false},'_gaq':{value:void 0,writable:false}});window.addEventListener('DOMContentLoaded',()=>{var e=document.querySelector('.banner');if(e!==null){e.className='0'}if(typeof $==='function'&&typeof $.isFunction==='function'){$('#downloadbtn').off('click')}})})();
 dailyuploads.net,datavaults.co,filespayouts.com,up-load.io,uploadrar.com,zmamobile.com#%#(()=>{window.addEventListener('load',()=>{var e=document.getElementById('downloadbtn');if(e!==null){e.disabled=false}e=document.getElementById('gdpr-cookie-notice');if(e!==null){e.remove()}e=document.getElementById('adblock_detected');if(e!==null){e.value=0}})})();
-datavaults.co#%#(()=>{Object.defineProperties(window,{clicked:{value:2,writable:false},atOptions:{value:{},writable:false}});var origFn=window.Function;var isAdPacker=a=>typeof a==='string'&&(a.includes('this.atob(')||/^\d+;\(function\(/.test(a));var handler={apply(t,thisArg,args){return args.some(isAdPacker)?function(){}:Reflect.apply(t,thisArg,args)},construct(t,args,newTarget){return args.some(isAdPacker)?function(){}:Reflect.construct(t,args,newTarget)}};window.Function=new Proxy(origFn,handler);Function.prototype.constructor=window.Function;window.addEventListener('DOMContentLoaded',()=>{var e=document.getElementById('dummy');if(e!==null){e.style.display='none'}e=document.getElementById('original');if(e!==null){e.style.display='block'}var t=setInterval(()=>{if(typeof $==='function'&&typeof $.isFunction==='function'){$('#original').off('click');$('#original').click(function(){this.form.submit()});$('#downloadbtn').off('click');$('#downloadbtn').click(function(){this.form.submit()});clearInterval(t)}},1e3)})})();
+datavaults.co#%#(()=>{Object.defineProperties(window,{'atOptions':{value:{},writable:false},'clicked':{value:2,writable:false}});var origFn=window.Function;var isAdPacker=a=>typeof a==='string'&&(a.includes('this.atob(')||/^\d+;\(function\(/.test(a));var handler={apply(t,thisArg,args){return args.some(isAdPacker)?function(){}:Reflect.apply(t,thisArg,args)},construct(t,args,newTarget){return args.some(isAdPacker)?function(){}:Reflect.construct(t,args,newTarget)}};window.Function=new Proxy(origFn,handler);Function.prototype.constructor=window.Function;window.addEventListener('DOMContentLoaded',()=>{var e=document.getElementById('dummy');if(e!==null){e.style.display='none'}e=document.getElementById('original');if(e!==null){e.style.display='block'}var t=setInterval(()=>{if(typeof $==='function'&&typeof $.isFunction==='function'){$('#original').off('click');$('#original').click(function(){this.form.submit()});$('#downloadbtn').off('click');$('#downloadbtn').click(function(){this.form.submit()});clearInterval(t)}},1e3)})})();
 dictionary.cambridge.org,fandom.com#%#(()=>{var isBadScript=e=>{try{if(e.tagName!=='SCRIPT'){return false}if((e.src||'').includes('html-load.com/loader.min.js')===true||e.hasAttribute('nowprocket')===true||(e.textContent||'').indexOf('function t(o,e){var r=n()')>=0){return true}}catch(t){}return false};document.querySelectorAll('script').forEach(t=>{if(isBadScript(t)===true){t.parentNode.removeChild(t)}});new MutationObserver(mutations=>{mutations.forEach(t=>{t.addedNodes.forEach(t=>{if(t.nodeType===Node.ELEMENT_NODE&&t.tagName==='SCRIPT'&&isBadScript(t)===true){t.parentNode.removeChild(t)}})})}).observe(document.documentElement,{childList:true,subtree:true});var _=window.fetch;window.fetch=function(e,r){try{var n=typeof e==='string'?e:e.url;if(n!==null&&n.includes('error-report.com')===true){return Promise.reject(Error('Blocked by client script'))}}catch(o){}return _.apply(this,arguments)}})();
 diffchecker.com#%#(()=>{localStorage.setItem('theme','dark');var d=new Date;d='-'+d.getMonth()+'-'+d.getFullYear();localStorage.setItem('closedDiffDesktopBanner',true);localStorage.setItem('alreadySawHomepageModal',true);localStorage.setItem('explainUses'+d,Number.MIN_SAFE_INTEGER);localStorage.setItem('mergeUses'+d,Number.MIN_SAFE_INTEGER);localStorage.setItem('textDiffLevelUses'+d,Number.MIN_SAFE_INTEGER);localStorage.setItem('textStatsUses'+d,Number.MIN_SAFE_INTEGER);localStorage.setItem('ignoreStringsUses'+d,Number.MIN_SAFE_INTEGER);localStorage.setItem('unifiedUses'+d,Number.MIN_SAFE_INTEGER);localStorage.setItem('collapsedUses'+d,Number.MIN_SAFE_INTEGER);localStorage.setItem('realTimeUses'+d,Number.MIN_SAFE_INTEGER);localStorage.setItem('syntaxHighlightUses'+d,Number.MIN_SAFE_INTEGER);localStorage.setItem('exportXlsxUses'+d,Number.MIN_SAFE_INTEGER);localStorage.setItem('exportPdfUses'+d,Number.MIN_SAFE_INTEGER);window.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('form > .hide-print').forEach(e=>{e.style.visibility='hidden';e.style.display='none'});new MutationObserver(mutations=>{mutations.forEach(mutation=>{mutation.addedNodes.forEach(node=>{if(node.nodeType===Node.ELEMENT_NODE){if(typeof node.matches==='function'&&node.matches('form > .hide-print')===true){node.style.visibility='hidden';node.style.display='none'}node.querySelectorAll('form > .hide-print').forEach(e=>{e.style.visibility='hidden';e.style.display='none'})}})})}).observe(document.documentElement,{childList:true,subtree:true})})})();
 fandom.com#%#(()=>{Object.defineProperties(window,{fandomAdsSlotsConfig:{value:{},writable:false},_plc:{value:{},writable:false},ads:{value:{},writable:false},FANDOM_ODYSSEY:{value:false,writable:false},ALGOLIA_INSIGHTS_SRC:{value:'',writable:false},__as_ready_resolve:{value:void 0,writable:false}})})();
@@ -23150,7 +23189,7 @@ pixiv.net##iframe:not([title*="reCAPTCHA" i])
 poipiku.com##[class$="SideBarAd" i]
 pornhub.com##.ad-link,.adContainer,.adContainer,.pb_template,.premiumAdvertWrapper,.premiumPromoBannerWrapper,.removeAdLink,.sniperModeEngaged,.topAdContainter,div#pb_template,li.js_promoItem
 reddit.com##.adLinkBar,div[class*="ad-"]:not(.unread-notification),shreddit-ad-post,shreddit-comments-page-ad,shreddit-dynamic-ad-link,[class*="promoted" i],[class*="promotedlink" i],[class*="XPromoPill" i],[data-before-content*="advertisement" i],[href*="alb.reddit.com"],[post-outbound-link*="alb.reddit.com"]
-regex101.com###regex-app > div:first-child > div > div:nth-child(2),body > div:last-child > div > div > div:nth-child(3)
+regex101.com##section[aria-label="Sponsors"]
 regexr.com##.noad
 rottentomatoes.com###header_and_leaderboard,.legacy-home-spotlight
 scribd.com##.between_page_portal_root
